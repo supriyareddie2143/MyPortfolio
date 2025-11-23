@@ -1,0 +1,304 @@
+.bg1
+{
+    background-color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.grid-container1
+{
+    display: grid;
+    grid-template-columns: auto auto;
+    margin-top: 20px;
+}
+.grid-container1>div
+{
+    color: ghostwhite;
+    font-size: 33px;
+}
+.grid-item1
+{
+    margin-left: 200px;
+}
+.grid-item2
+{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    justify-content: end;
+    column-gap: 20px;
+}
+.grid-item2>div>a
+{
+    font-size: 20px;
+ text-decoration: none;
+    color: ghostwhite;
+
+}
+.grid-item2>div
+{
+    text-decoration: none;
+    color: ghostwhite;
+}
+.grid-5
+{
+    margin-right: 200px;
+}
+.heading1
+{
+    color: ghostwhite;
+    margin-left: 200px;
+    margin-top: 300px;
+}
+.head1
+{
+    font-size: 25px;
+    margin-bottom: 0px;
+
+}
+.head2
+{
+    margin-top: 10px;
+    font-size: 40px;
+}
+.dfbg
+{
+    background-color: rgb(20,20,20);
+}
+.grid-container2{
+    display: grid;
+    grid-template-columns: auto auto;
+    color: ghostwhite;
+    column-gap: 20px;
+    padding-top: 100px;
+}
+.grid-item6>img
+{
+    margin-left: 200px;
+
+}
+.s1
+{
+    margin-top: 0px;
+}
+.grid-item7
+{
+    margin-right: 150px;
+}
+.myservices
+{
+    color: ghostwhite;
+    margin-left: 200px;
+    margin-top: 100px;
+}
+/* .myservices > p
+{
+    font-size: 60px;
+    font-weight: bold;
+}
+.row
+{
+    column-gap: 40px;
+}
+.card-body
+{
+    background-color: rgb(54, 53, 53);
+    border-radius: 60px;
+}
+.port
+{
+    margin-top: 100px;
+    margin-left: 200px;
+    color: ghostwhite;
+} */
+.port >p
+{
+    font-size: 60px;
+    font-weight: bold;
+
+}
+.port-grid
+{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    margin-top: 50px;
+    column-gap: 50px;
+}
+.grid-item8>div>img
+{
+    width: 350px;
+    height: 450px;
+    border-radius: 20px;
+
+}
+.grid-item9>div>img
+{
+    width: 350px;
+    height: 450px;
+    border-radius: 20px;
+
+}
+.grid-item10>div>img
+{
+    width: 350px;
+    height: 450px;
+    border-radius: 20px;
+    margin-right: 400px;
+}
+.more
+{
+    text-align: center;
+    margin-top: 150px;
+    border: 1px solid rgb(231,60,63);
+    margin-left: 500px;
+    margin-right: 500px;
+    padding: 10px;
+} 
+.myservices{
+    margin-left: 200px;
+    margin-top: 100px;
+    color: ghostwhite;
+   font-size: 60px;
+    font-weight: bold;
+}
+.card1{
+    background-color: rgb(73, 69, 69);
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    transition:  background-color 0.5s,transform 0.5s;
+}
+.card1>p{
+    font-size: 14px;
+}
+.card1>a{
+    font-size: 12px;
+    text-decoration: none;
+    color: ghostwhite;
+}
+.card1:hover{
+    background-color: rgb(244, 3, 43);
+    transform: translateY(-10px);
+}
+.card2:hover{
+    background-color: greenyellow;
+    transform: translateY(-10px);
+}
+.card3:hover{
+    background-color: pink;
+    transform: translateY(-10px);
+}
+.card2{
+    background-color: rgb(73, 69, 69);
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    transition:  background-color 0.5s,transform 0.5s;
+}
+.card2>p{
+    font-size: 14px;
+}
+.card2>a{
+    font-size: 12px;
+    text-decoration: none;
+    color: ghostwhite;
+}
+.card3{
+    background-color: rgb(73, 69, 69);
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    transition:  background-color 0.5s,transform 0.5s;
+}
+.card3>p{
+    font-size: 14px;
+}
+.card3>a{
+    font-size: 12px;
+    text-decoration: none;
+    color: ghostwhite;
+}
+.grid-services{
+    display: grid;
+    grid-template-columns: auto auto auto ;
+    column-gap: 10px;
+    /* margin-right: 200px; */
+}
+.items3{
+    margin-right: 200px;
+}
+.port{
+    margin-top: 100px;
+    margin-left: 200px;
+    color: ghostwhite;
+}
+.contact{
+    margin-left: 200px;
+    margin-top: 200px;
+}
+.grid-container{
+    display: grid;
+}
+.c1{
+    color: white;
+    font-weight: bold;
+    font-size: 60px;
+    padding: 15px;
+
+}
+.c2{
+   font-size: 22px;
+ margin-top: 50px;
+}
+.c3{
+  font-size: 22px;
+ margin-top: 50px;
+}
+.grid-item11>button>a{
+  color: white;
+  text-decoration: none;
+}
+.grid-item11>button{
+    width: 200px;
+    height: 50px;
+    margin-top: 100px;
+ background-color: rgb(232, 20, 56);
+    border-radius: 10px;
+    border: none;
+
+}
+.copyrights{
+    text-align: center;
+    color: antiquewhite;
+    padding-left: 10px;
+    background-color: rgb(44, 43, 43);
+    height: 20px;
+}
+.grid-item11{
+    color: ghostwhite;
+}
+.grid-item12 > form > div
+{
+    margin-top: 80px;
+}
+.grid-item12>form>div>button{
+    width: 200px;
+    height: 50px;
+    margin-top: 100px;
+ background-color: rgb(232, 20, 56);
+    border-radius: 10px;
+    border: none;
+
+}
+input{
+    height:30px ;
+    width: 600px;
+    background-color: rgb(40, 38, 38);
+   padding: 15px;
+ border-radius: 10px;
+    border: none;
+
+}
+textarea{
+    border-radius: 10px;
+    background-color: rgb(37, 36, 36);
+    border: none;
+    width: 600px;
+}
